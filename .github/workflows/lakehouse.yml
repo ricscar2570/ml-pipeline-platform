@@ -1,0 +1,56 @@
+name: Claims lakehouse
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  terraform:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    defaults:
+      run:
+        working-directory: lakehouse/infra
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: 1.10.5
+      - run: terraform fmt -check
+      - run: terraform init -backend=false -lockfile=readonly
+      - run: terraform validate
+      - run: terraform test
+  iceberg:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    env:
+      ICEBERG_JAR: /tmp/iceberg.jar
+      SPARK_LOCAL_IP: 127.0.0.1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - run: |
+          python -m pip install pyspark==3.5.4
+          curl -fsSL --retry 3 https://repo.maven.apache.org/maven2/org/apache/iceberg/iceberg-spark-runtime-3.5_2.12/1.7.1/iceberg-spark-runtime-3.5_2.12-1.7.1.jar -o "$ICEBERG_JAR"
+          echo "cdf7357865d8d91764e0f147a2d76bc3e1e2b8792ddc0d3be329b3d34aaf218c  $ICEBERG_JAR" | sha256sum -c
+      - run: python -m unittest discover -s lakehouse/tests -v
+      - if: github.event_name == 'workflow_dispatch' || github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          python -m pipeline.acquire build/cms
+          python -m pipeline build/cms build/ref.json --audit-dates
+          python verify.py build/ref.json
+          echo "CMS_PATH=build/cms" >> "$GITHUB_ENV"
+      - shell: bash
+        run: python -m lakehouse.check ${CMS_PATH:-} | tee result.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lakehouse-audit
+          path: result.txt

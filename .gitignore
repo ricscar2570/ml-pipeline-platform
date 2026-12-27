@@ -9,3 +9,10 @@ data/
 build/
 out/
 .coverage
+.terraform/
+*.tfstate*
+*.tfplan
+*.tfvars
+spark-warehouse/
+metastore_db/
+derby.log
