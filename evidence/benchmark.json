@@ -1,0 +1,53 @@
+{
+  "cells": 66,
+  "cohort": 116352,
+  "event_tables": {
+    "inpatient": {
+      "excluded": {},
+      "included": 66773,
+      "rows": 66773
+    },
+    "outpatient": {
+      "excluded": {},
+      "included": 790790,
+      "rows": 790790
+    },
+    "pde": {
+      "excluded": {},
+      "included": 5552421,
+      "rows": 5552421
+    }
+  },
+  "input": "generated narrow CSV, three event columns",
+  "inputs": {
+    "beneficiary_2008": {
+      "rows": 116352,
+      "sha256": "4ed81f319645e6e193a863f030c7d32c63f522991d42474905538e20c69852f5"
+    },
+    "beneficiary_2009": {
+      "rows": 116352,
+      "sha256": "81db3af368812fe5fdceb4f0db1cc6b9012f1da946a7e49bb306dcbc6aa5ac33"
+    },
+    "beneficiary_2010": {
+      "rows": 116352,
+      "sha256": "f8b196d842989f8c26bf820bce1ffc3ec8247c0cd863edf0690d9f48341fc408"
+    },
+    "inpatient": {
+      "rows": 66773,
+      "sha256": "3128f9da536bdf47acb917fed69a52b4b111e37fd53e5a860ec53a0c820b5d5e"
+    },
+    "outpatient": {
+      "rows": 790790,
+      "sha256": "e2ad96c3bec3c0c852601e3984a99dc63aca3d520298bacb0ce80bca6dd5b949"
+    },
+    "pde": {
+      "rows": 5552421,
+      "sha256": "611606a343a771ec75b46d07bb7ebba91130bef213a9a2fcead11e6cc8355f25"
+    }
+  },
+  "python": "3.12.16",
+  "report_sha256": "3ae3682a240f63a04b86c0d5d1bbf50251b37054a46c4c8f824d5e0a01f8ba5f",
+  "rows": 6409984,
+  "rows_per_second": 583016,
+  "seconds": 10.995
+}

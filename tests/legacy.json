@@ -1,0 +1,564 @@
+{
+  "association_cube": [
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_ALZHDMTA",
+      "group": "condition",
+      "mean_event_count": 1.5,
+      "n": 6,
+      "target": "inpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_ALZHDMTA",
+      "group": "no_condition",
+      "mean_event_count": 1.3333333333333333,
+      "n": 6,
+      "target": "inpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_ALZHDMTA",
+      "group": "condition",
+      "mean_event_count": 2.3333333333333335,
+      "n": 6,
+      "target": "outpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_ALZHDMTA",
+      "group": "no_condition",
+      "mean_event_count": 2.5,
+      "n": 6,
+      "target": "outpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_ALZHDMTA",
+      "group": "condition",
+      "mean_event_count": 3.6666666666666665,
+      "n": 6,
+      "target": "pde"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_ALZHDMTA",
+      "group": "no_condition",
+      "mean_event_count": 3.5,
+      "n": 6,
+      "target": "pde"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_CHF",
+      "group": "condition",
+      "mean_event_count": 1.3333333333333333,
+      "n": 6,
+      "target": "inpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_CHF",
+      "group": "no_condition",
+      "mean_event_count": 1.5,
+      "n": 6,
+      "target": "inpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_CHF",
+      "group": "condition",
+      "mean_event_count": 2.3333333333333335,
+      "n": 6,
+      "target": "outpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_CHF",
+      "group": "no_condition",
+      "mean_event_count": 2.5,
+      "n": 6,
+      "target": "outpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_CHF",
+      "group": "condition",
+      "mean_event_count": 3.6666666666666665,
+      "n": 6,
+      "target": "pde"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_CHF",
+      "group": "no_condition",
+      "mean_event_count": 3.5,
+      "n": 6,
+      "target": "pde"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_CHRNKIDN",
+      "group": "condition",
+      "mean_event_count": 1.3333333333333333,
+      "n": 6,
+      "target": "inpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_CHRNKIDN",
+      "group": "no_condition",
+      "mean_event_count": 1.5,
+      "n": 6,
+      "target": "inpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_CHRNKIDN",
+      "group": "condition",
+      "mean_event_count": 2.3333333333333335,
+      "n": 6,
+      "target": "outpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_CHRNKIDN",
+      "group": "no_condition",
+      "mean_event_count": 2.5,
+      "n": 6,
+      "target": "outpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_CHRNKIDN",
+      "group": "condition",
+      "mean_event_count": 3.6666666666666665,
+      "n": 6,
+      "target": "pde"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_CHRNKIDN",
+      "group": "no_condition",
+      "mean_event_count": 3.5,
+      "n": 6,
+      "target": "pde"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_CNCR",
+      "group": "condition",
+      "mean_event_count": 1.25,
+      "n": 4,
+      "target": "inpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_CNCR",
+      "group": "no_condition",
+      "mean_event_count": 1.5,
+      "n": 8,
+      "target": "inpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_CNCR",
+      "group": "condition",
+      "mean_event_count": 2.5,
+      "n": 4,
+      "target": "outpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_CNCR",
+      "group": "no_condition",
+      "mean_event_count": 2.375,
+      "n": 8,
+      "target": "outpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_CNCR",
+      "group": "condition",
+      "mean_event_count": 3.5,
+      "n": 4,
+      "target": "pde"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_CNCR",
+      "group": "no_condition",
+      "mean_event_count": 3.625,
+      "n": 8,
+      "target": "pde"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_COPD",
+      "group": "condition",
+      "mean_event_count": 1.4285714285714286,
+      "n": 7,
+      "target": "inpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_COPD",
+      "group": "no_condition",
+      "mean_event_count": 1.4,
+      "n": 5,
+      "target": "inpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_COPD",
+      "group": "condition",
+      "mean_event_count": 2.4285714285714284,
+      "n": 7,
+      "target": "outpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_COPD",
+      "group": "no_condition",
+      "mean_event_count": 2.4,
+      "n": 5,
+      "target": "outpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_COPD",
+      "group": "condition",
+      "mean_event_count": 3.5714285714285716,
+      "n": 7,
+      "target": "pde"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_COPD",
+      "group": "no_condition",
+      "mean_event_count": 3.6,
+      "n": 5,
+      "target": "pde"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_DEPRESSN",
+      "group": "condition",
+      "mean_event_count": 1.3333333333333333,
+      "n": 6,
+      "target": "inpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_DEPRESSN",
+      "group": "no_condition",
+      "mean_event_count": 1.5,
+      "n": 6,
+      "target": "inpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_DEPRESSN",
+      "group": "condition",
+      "mean_event_count": 2.5,
+      "n": 6,
+      "target": "outpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_DEPRESSN",
+      "group": "no_condition",
+      "mean_event_count": 2.3333333333333335,
+      "n": 6,
+      "target": "outpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_DEPRESSN",
+      "group": "condition",
+      "mean_event_count": 3.5,
+      "n": 6,
+      "target": "pde"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_DEPRESSN",
+      "group": "no_condition",
+      "mean_event_count": 3.6666666666666665,
+      "n": 6,
+      "target": "pde"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_DIABETES",
+      "group": "condition",
+      "mean_event_count": 1.4285714285714286,
+      "n": 7,
+      "target": "inpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_DIABETES",
+      "group": "no_condition",
+      "mean_event_count": 1.4,
+      "n": 5,
+      "target": "inpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_DIABETES",
+      "group": "condition",
+      "mean_event_count": 2.4285714285714284,
+      "n": 7,
+      "target": "outpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_DIABETES",
+      "group": "no_condition",
+      "mean_event_count": 2.4,
+      "n": 5,
+      "target": "outpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_DIABETES",
+      "group": "condition",
+      "mean_event_count": 3.5714285714285716,
+      "n": 7,
+      "target": "pde"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_DIABETES",
+      "group": "no_condition",
+      "mean_event_count": 3.6,
+      "n": 5,
+      "target": "pde"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_ISCHMCHT",
+      "group": "condition",
+      "mean_event_count": 1.5,
+      "n": 4,
+      "target": "inpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_ISCHMCHT",
+      "group": "no_condition",
+      "mean_event_count": 1.375,
+      "n": 8,
+      "target": "inpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_ISCHMCHT",
+      "group": "condition",
+      "mean_event_count": 2.5,
+      "n": 4,
+      "target": "outpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_ISCHMCHT",
+      "group": "no_condition",
+      "mean_event_count": 2.375,
+      "n": 8,
+      "target": "outpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_ISCHMCHT",
+      "group": "condition",
+      "mean_event_count": 3.5,
+      "n": 4,
+      "target": "pde"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_ISCHMCHT",
+      "group": "no_condition",
+      "mean_event_count": 3.625,
+      "n": 8,
+      "target": "pde"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_OSTEOPRS",
+      "group": "condition",
+      "mean_event_count": 1.4444444444444444,
+      "n": 9,
+      "target": "inpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_OSTEOPRS",
+      "group": "no_condition",
+      "mean_event_count": 1.3333333333333333,
+      "n": 3,
+      "target": "inpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_OSTEOPRS",
+      "group": "condition",
+      "mean_event_count": 2.3333333333333335,
+      "n": 9,
+      "target": "outpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_OSTEOPRS",
+      "group": "no_condition",
+      "mean_event_count": 2.6666666666666665,
+      "n": 3,
+      "target": "outpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_OSTEOPRS",
+      "group": "condition",
+      "mean_event_count": 3.6666666666666665,
+      "n": 9,
+      "target": "pde"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_OSTEOPRS",
+      "group": "no_condition",
+      "mean_event_count": 3.3333333333333335,
+      "n": 3,
+      "target": "pde"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_RA_OA",
+      "group": "condition",
+      "mean_event_count": 1.5,
+      "n": 2,
+      "target": "inpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_RA_OA",
+      "group": "no_condition",
+      "mean_event_count": 1.4,
+      "n": 10,
+      "target": "inpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_RA_OA",
+      "group": "condition",
+      "mean_event_count": 2.5,
+      "n": 2,
+      "target": "outpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_RA_OA",
+      "group": "no_condition",
+      "mean_event_count": 2.4,
+      "n": 10,
+      "target": "outpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_RA_OA",
+      "group": "condition",
+      "mean_event_count": 3.5,
+      "n": 2,
+      "target": "pde"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_RA_OA",
+      "group": "no_condition",
+      "mean_event_count": 3.6,
+      "n": 10,
+      "target": "pde"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_STRKETIA",
+      "group": "condition",
+      "mean_event_count": 1.4545454545454546,
+      "n": 11,
+      "target": "inpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_STRKETIA",
+      "group": "no_condition",
+      "mean_event_count": 1.0,
+      "n": 1,
+      "target": "inpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_STRKETIA",
+      "group": "condition",
+      "mean_event_count": 2.3636363636363638,
+      "n": 11,
+      "target": "outpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_STRKETIA",
+      "group": "no_condition",
+      "mean_event_count": 3.0,
+      "n": 1,
+      "target": "outpatient"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_STRKETIA",
+      "group": "condition",
+      "mean_event_count": 3.6363636363636362,
+      "n": 11,
+      "target": "pde"
+    },
+    {
+      "any_event_prevalence": 1.0,
+      "feature": "SP_STRKETIA",
+      "group": "no_condition",
+      "mean_event_count": 3.0,
+      "n": 1,
+      "target": "pde"
+    }
+  ],
+  "event_count_distribution": {
+    "inpatient": {
+      "any_event_prevalence": 1.0,
+      "mean": 1.4166666666666667,
+      "median": 1,
+      "n": 12,
+      "p90": 2,
+      "p99": 2
+    },
+    "outpatient": {
+      "any_event_prevalence": 1.0,
+      "mean": 2.4166666666666665,
+      "median": 2,
+      "n": 12,
+      "p90": 3,
+      "p99": 3
+    },
+    "pde": {
+      "any_event_prevalence": 1.0,
+      "mean": 3.5833333333333335,
+      "median": 4,
+      "n": 12,
+      "p90": 4,
+      "p99": 4
+    }
+  },
+  "rows": {
+    "inpatient": 17,
+    "outpatient": 29,
+    "pde": 43
+  },
+  "unique_beneficiaries_2008": 12
+}
