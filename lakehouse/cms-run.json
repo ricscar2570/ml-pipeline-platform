@@ -1,0 +1,38 @@
+{
+  "source_commit": "14ce99c4533cbdb2aabd7bff6872c999d35cd552",
+  "source_job": "https://github.com/ricscar2570/ml-pipeline-platform/actions/runs/52079435788/job/161032435055",
+  "runtime": "Spark 3.5.4, Iceberg 1.7.1, local Hadoop catalog on GitHub Actions",
+  "result": {
+    "batch_id": "38632ac42b95ec561fb8f35f6e7c9ff8478a51fa501b1f2a16115b1a87d29db6",
+    "table": "lake.demo.claims_2008",
+    "snapshot_id": "895439291223131474",
+    "cells": 66,
+    "event_rows": 6409984,
+    "audit": {
+      "inpatient": {
+        "excluded": {
+          "before_period": 224,
+          "invalid_date": 68
+        },
+        "included": 66481,
+        "rows": 66773
+      },
+      "outpatient": {
+        "excluded": {
+          "before_period": 312,
+          "invalid_date": 11253
+        },
+        "included": 779225,
+        "rows": 790790
+      },
+      "pde": {
+        "excluded": {},
+        "included": 5552421,
+        "rows": 5552421
+      }
+    },
+    "missing_optional": [
+      "beneficiary_2010"
+    ]
+  }
+}

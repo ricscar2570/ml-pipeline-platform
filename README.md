@@ -7,6 +7,12 @@
 
 **Scope** · CMS DE-SynPUF Sample 1 and generated fixtures only. No patient data, clinical recommendations or model serving.
 
+## Spark and Iceberg implementation
+
+[![Lakehouse checks](https://github.com/ricscar2570/ml-pipeline-platform/actions/workflows/lakehouse.yml/badge.svg)](https://github.com/ricscar2570/ml-pipeline-platform/actions/workflows/lakehouse.yml)
+
+The [second architecture](lakehouse/README.md) reconciles Spark output against Python before committing aggregate Parquet data to Apache Iceberg. It includes a real local Spark integration test, an Airflow DAG and Terraform for Amazon S3 and AWS Glue. Cloud service calls in orchestration tests are simulated. The original CLI below still needs only the Python standard library.
+
 ## CMS run · 6,409,984 event rows accounted for
 
 [Verified GitHub Actions run](https://github.com/ricscar2570/ml-pipeline-platform/actions/runs/52078265521/job/161028669828) · [Frozen source digests and counts](evidence/cms.json) · [Verification code](verify.py)
