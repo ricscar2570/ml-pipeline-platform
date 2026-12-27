@@ -4,6 +4,7 @@ import os
 from pathlib import Path
 import sys
 import tempfile
+from unittest.mock import patch
 
 from pyspark.sql import SparkSession
 from pipeline.demo import generate
@@ -35,6 +36,19 @@ def main(work):
                 assert spark.table(first["table"]).count() == 66
                 old = spark.read.option("snapshot-id", str(first["snapshot_id"])).table(first["table"])
                 assert old.count() == 66
+                # A bad independent reference must stop before any Iceberg commit.
+                ref = json.loads((batch / "manifest.json").read_bytes())["reference"]
+                ref["association_cube"][0]["events"] += 1
+                with patch("lakehouse.job.validate", return_value=(batch.name, ref)):
+                    try:
+                        run(spark, str(batch), "demo")
+                    except ValueError as exc:
+                        assert "aggregate reconciliation" in str(exc)
+                    else:
+                        raise AssertionError("mismatch was published")
+                snapshots = spark.table(first["table"] + ".snapshots")
+                assert {r.snapshot_id for r in snapshots.collect()} == {
+                    first["snapshot_id"], second["snapshot_id"]}
                 assert all(x.file_format == "PARQUET" for x in spark.table(first["table"] + ".files").collect())
         print("SPARK_ICEBERG_PARITY_OK")
     finally:
