@@ -21,3 +21,9 @@ The schema is intentionally separate. The application, UI, model code, diagnosis
 3. Confirm each table balances and all 66 populated cells reconcile in the large benchmark.
 4. Review the separate CMS workflow and any missing sources. Keep benchmark and CMS evidence separate.
 5. For a changed reference, inspect the source diff and explain the semantic change before updating the fixture.
+
+## Replicating the public input
+
+The [independent run](https://github.com/ricscar2570/ml-pipeline-platform/actions/runs/52078265521/job/161028669828) at 0e0707a recorded a compact summary and the digest of the complete CMS report. The permanent [receipt](../evidence/cms.json) is copied from those logs. Running `python verify.py build/cms.json` compares the source receipts and group count, then the exact bytes of the full JSON, including group values. A newly available optional source, a repackaged ZIP or a deliberate schema change will fail that comparison. Review those differences instead of automatically overwriting the baseline. Use the same command line and version shown in the README for a comparable run.
+
+The [first attempt](https://github.com/ricscar2570/ml-pipeline-platform/actions/runs/52078098989) stopped on a source date outside the declared window. The explicit date audit was added to account for every input row without including malformed dates in the metrics. The default still fails on a bad date. The fixture parity test applies to valid inputs only.

@@ -32,3 +32,7 @@ If a run fails, keep the prior report, inspect the failing source and retry into
 ## Design limits
 
 The process streams events and stores membership, group indexes and counters in memory. Memory grows with cohort size and flag count. Exact distribution quantiles require sorting one vector per event type. This design targets a single worker. Run one writer per output destination. Atomic replacement protects readers from incomplete files, but concurrent successful writers would still compete. For much larger cohorts partition by member, aggregate member counts first, then recompute global quantiles over those counts.
+
+## Date audit
+
+By default a date error fails the job. The CMS check opts into `--audit-dates`. It partitions malformed dates, dates before 2008 and dates after 2010 into separate counters before the window and membership checks. Excluded rows never contribute to a group. The raw input total remains comparable to the source even when the number of eligible events differs. This policy changes the scope of the historical aggregation for out-of-period rows. It never silently moves an event into a different year.

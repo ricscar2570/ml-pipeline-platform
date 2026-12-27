@@ -1,0 +1,90 @@
+{
+  "job": "https://github.com/ricscar2570/ml-pipeline-platform/actions/runs/52078265521/job/161028669828",
+  "commit": "0e0707a3bc3da8421c0a77743d4435c93e6d89f8",
+  "report_sha256": "25c4fcee61fb3927e06dbb45433e83b3729b4023d6def8100eb0c8ba1431fe9b",
+  "summary": {
+    "date_policy": "exclude_and_count",
+    "event_count_distribution": {
+      "inpatient": {
+        "any_event_prevalence": 0.3244035341034104,
+        "mean": 0.5713782315731574,
+        "median": 0,
+        "n": 116352,
+        "p90": 2,
+        "p99": 5
+      },
+      "outpatient": {
+        "any_event_prevalence": 0.7325701320132013,
+        "mean": 6.697134557205721,
+        "median": 4,
+        "n": 116352,
+        "p90": 18,
+        "p99": 32
+      },
+      "pde": {
+        "any_event_prevalence": 0.8554902365236523,
+        "mean": 47.720890057755774,
+        "median": 26,
+        "n": 116352,
+        "p90": 129,
+        "p99": 198
+      }
+    },
+    "event_rows": 6409984,
+    "event_tables": {
+      "inpatient": {
+        "excluded": {
+          "before_period": 224,
+          "invalid_date": 68
+        },
+        "included": 66481,
+        "rows": 66773
+      },
+      "outpatient": {
+        "excluded": {
+          "before_period": 312,
+          "invalid_date": 11253
+        },
+        "included": 779225,
+        "rows": 790790
+      },
+      "pde": {
+        "excluded": {},
+        "included": 5552421,
+        "rows": 5552421
+      }
+    },
+    "inputs": {
+      "beneficiary_2008": {
+        "rows": 116352,
+        "sha256": "2b0c9cbfb07a6eb46d5f96472c0891275a390b686c3fa34daae8d3e53d70b18b"
+      },
+      "beneficiary_2009": {
+        "rows": 114538,
+        "sha256": "dff1853368d8279cd60efabd067ad518decd5f200475134e0b4d0408880bb379"
+      },
+      "inpatient": {
+        "rows": 66773,
+        "sha256": "ac25124184d22863aff538607097d2d0c880d19f7d58f882f9d31129c492d893"
+      },
+      "outpatient": {
+        "rows": 790790,
+        "sha256": "7c94a94c8c676511d0bbea2dae3e6511980bdb8e44003285a0619a7ef38f9495"
+      },
+      "pde": {
+        "rows": 5552421,
+        "sha256": "69f704c8d462996a24ff2b6946c420128ac6adf862375e0d9f35eddc835ff0ac"
+      }
+    },
+    "missing_optional": [
+      "beneficiary_2010"
+    ],
+    "schema": "healthsolver.synthetic-claims.v1",
+    "unique_beneficiaries_2008": 116352,
+    "version": "1.0.0",
+    "window": [
+      2008,
+      2010
+    ]
+  }
+}

@@ -33,6 +33,7 @@ jobs:
           assert {k:v["rows"] for k,v in report["event_tables"].items()} == {
               "inpatient": 66773, "outpatient": 790790, "pde": 5552421}
           PY
+      - run: python verify.py build/cms.json
       - uses: actions/upload-artifact@v4
         with:
           name: cms-aggregates
