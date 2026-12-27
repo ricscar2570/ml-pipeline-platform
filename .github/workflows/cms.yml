@@ -18,7 +18,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pipeline.acquire build/cms
-      - run: python -m pipeline build/cms build/cms.json
+      - run: python -m pipeline build/cms build/cms.json --audit-dates
       - run: |
           python - <<'PY'
           import json, hashlib, pathlib
@@ -27,6 +27,7 @@ jobs:
           print("sha256", hashlib.sha256(raw).hexdigest())
           cells = report.pop("association_cube")
           print(json.dumps(report, sort_keys=True))
+          assert all(t["included"] > 0 for t in report["event_tables"].values())
           assert len(cells) == 66
           assert report["unique_beneficiaries_2008"] == 116352
           assert {k:v["rows"] for k,v in report["event_tables"].items()} == {

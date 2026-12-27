@@ -35,10 +35,10 @@ def cohort(root, receipts):
     return members, groups
 
 
-def summarize(root, *, followup=False, strict=False):
+def summarize(root, *, followup=False, strict=False, audit_dates=False):
     root = Path(root)
     missing = [k for k in (*REQUIRED, *OPTIONAL) if not (root / f"{k}.zip").is_file()]
-    if strict and missing or set(missing).intersection(REQUIRED):
+    if (strict and missing) or set(missing).intersection(REQUIRED):
         raise ValueError("missing sources: " + ", ".join(missing))
     receipts = {}
     members, groups = cohort(root, receipts)
@@ -56,9 +56,18 @@ def summarize(root, *, followup=False, strict=False):
         counts = [0] * len(members)
         excluded = Counter()
         for key, stamp in records(root / f"{kind}.zip", (ID, field), receipts):
-            year = service_year(stamp)
+            try:
+                year = service_year(stamp)
+            except ValueError:
+                if not audit_dates:
+                    raise
+                excluded["invalid_date"] += 1
+                continue
             if not 2008 <= year <= 2010:
-                raise ValueError("event outside source period")
+                if not audit_dates:
+                    raise ValueError("event outside source period")
+                excluded["before_period" if year < 2008 else "after_period"] += 1
+                continue
             if followup and year == 2008:
                 excluded["baseline_year"] += 1
             elif key not in members:
@@ -89,6 +98,7 @@ def summarize(root, *, followup=False, strict=False):
                 "any_event_prevalence": active / size, "mean_event_count": events / size,
             })
     return {
+        **({"date_policy": "exclude_and_count"} if audit_dates else {}),
         "schema": "healthsolver.synthetic-claims.v1", "version": VERSION,
         "window": [2009 if followup else 2008, 2010], "missing_optional": missing,
         "inputs": receipts, "unique_beneficiaries_2008": len(members),

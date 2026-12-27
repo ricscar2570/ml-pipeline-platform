@@ -130,3 +130,13 @@ class ClaimsTests(unittest.TestCase):
         (self.root / "pde.zip").write_bytes(b"broken")
         self.assertNotEqual(subprocess.run(cmd, capture_output=True).returncode, 0)
         self.assertEqual(before, self.dest.read_bytes())
+
+    def test_explicit_date_audit(self):
+        self.replace(ID + ",SRVC_DT", "Z,20071231", "Z,20110101", "Z,",
+                     "S000000,20080229", "S000001,20101231", "X,20090101")
+        result = summarize(self.root, followup=True, audit_dates=True)
+        self.assertEqual(result["event_tables"]["pde"], {
+            "rows": 6, "included": 1, "excluded": {
+                "invalid_date": 1, "before_period": 1, "after_period": 1,
+                "baseline_year": 1, "outside_cohort": 1}})
+        self.assertEqual(result["date_policy"], "exclude_and_count")
